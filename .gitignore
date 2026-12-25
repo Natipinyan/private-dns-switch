@@ -1,0 +1,17 @@
+# Build output
+build/
+*.apk
+*.aab
+*.idsig
+
+# Signing keys - never commit
+*.keystore
+*.jks
+
+# Locally downloaded Android platform-tools (adb, fastboot, ...)
+tools/
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
