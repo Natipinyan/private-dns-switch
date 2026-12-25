@@ -99,3 +99,7 @@ src/il/home/dnsswitch/
   Dns.java                   Preferences and Private DNS access
   BootReceiver.java          Start on boot and after updates
 ```
+
+## License
+
+Released under the [MIT License](LICENSE).
